@@ -1010,7 +1010,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b761d8ac51fa13245915400d84553980, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DelayedAudioPlayer
-  delayTime: 12
+  delayTime: 5
 --- !u!82 &571815040
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1450,7 +1450,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 481995042327841608, guid: 0630ddb66c43ce74b926a6ec5e0b0b3e, type: 3}
       propertyPath: walkSpeed
-      value: 20
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 481995042327841608, guid: 0630ddb66c43ce74b926a6ec5e0b0b3e, type: 3}
       propertyPath: jumpHeight
@@ -1462,7 +1462,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 481995042327841608, guid: 0630ddb66c43ce74b926a6ec5e0b0b3e, type: 3}
       propertyPath: sprintSpeed
-      value: 40
+      value: 60
       objectReference: {fileID: 0}
     - target: {fileID: 1788623314744564116, guid: 0630ddb66c43ce74b926a6ec5e0b0b3e, type: 3}
       propertyPath: m_Name
@@ -2291,7 +2291,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b761d8ac51fa13245915400d84553980, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DelayedAudioPlayer
-  delayTime: 60
+  delayTime: 47
 --- !u!82 &1529382987
 AudioSource:
   m_ObjectHideFlags: 0
@@ -2305,13 +2305,13 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 3fa1208a398dc954095a2be1b8c4bab7, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.082
   m_Pitch: 1
   Loop: 0
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 128
+  Priority: 0
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
