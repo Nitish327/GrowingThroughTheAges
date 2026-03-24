@@ -1,0 +1,79 @@
+fileFormatVersion: 2
+guid: ff33181e5f832bd47a2bc2f49bc8e740
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\tree_gn\scene.bin
+    assetPath: Assets\tree_gn\scene.bin
+  - type: 1
+    originalUri: Assets\tree_gn\textures\ClusterB_diffuse.png
+    assetPath: Assets\tree_gn\textures\ClusterB_diffuse.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\ClusterB_specularGlossiness.png
+    assetPath: Assets\tree_gn\textures\ClusterB_specularGlossiness.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\ClusterB_normal.png
+    assetPath: Assets\tree_gn\textures\ClusterB_normal.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\VinesB_diffuse.png
+    assetPath: Assets\tree_gn\textures\VinesB_diffuse.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\VinesB_specularGlossiness.png
+    assetPath: Assets\tree_gn\textures\VinesB_specularGlossiness.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\VinesB_normal.png
+    assetPath: Assets\tree_gn\textures\VinesB_normal.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\ClusterB2_diffuse.png
+    assetPath: Assets\tree_gn\textures\ClusterB2_diffuse.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\BarkB_diffuse.png
+    assetPath: Assets\tree_gn\textures\BarkB_diffuse.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\BarkB_specularGlossiness.png
+    assetPath: Assets\tree_gn\textures\BarkB_specularGlossiness.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\BarkB_normal.png
+    assetPath: Assets\tree_gn\textures\BarkB_normal.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\PruneB_diffuse.png
+    assetPath: Assets\tree_gn\textures\PruneB_diffuse.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\PruneB_specularGlossiness.png
+    assetPath: Assets\tree_gn\textures\PruneB_specularGlossiness.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\PruneB_normal.png
+    assetPath: Assets\tree_gn\textures\PruneB_normal.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\CortexB_diffuse.png
+    assetPath: Assets\tree_gn\textures\CortexB_diffuse.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\CortexB_specularGlossiness.png
+    assetPath: Assets\tree_gn\textures\CortexB_specularGlossiness.png
+  - type: 1
+    originalUri: Assets\tree_gn\textures\CortexB_normal.png
+    assetPath: Assets\tree_gn\textures\CortexB_normal.png
+  reportItems: []
