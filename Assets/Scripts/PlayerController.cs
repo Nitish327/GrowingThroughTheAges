@@ -23,12 +23,12 @@ public class PlayerController : MonoBehaviour
     public float gravity = -9.8f;
     public float jumpHeight = 1.2f;
 
+    public bool isActive = true;
+
     float sprintTimer;
     float cooldownTimer;
     bool isSprinting;
     bool sprintOnCooldown;
-
-   
 
     Vector3 _PlayerVelocity;
     bool isGrounded;
@@ -57,29 +57,24 @@ public class PlayerController : MonoBehaviour
     {
         isGrounded = controller.isGrounded;
 
-    }
-
-    void FixedUpdate()
-    {
         MoveInput(input.Movement.ReadValue<Vector2>());
-    }
-
-    void LateUpdate()
-    {
         LookInput(input.Look.ReadValue<Vector2>());
     }
 
     void MoveInput(Vector2 inputVec)
     {
-        Vector3 moveDirection = Vector3.zero;
-        moveDirection.x = inputVec.x;
-        moveDirection.z = inputVec.y;
+        if (isActive)
+        {
+            Vector3 moveDirection = Vector3.zero;
+            moveDirection.x = inputVec.x;
+            moveDirection.z = inputVec.y;
 
-        HandleSprint();
+            HandleSprint();
 
-        float currentSpeed = isSprinting ? sprintSpeed : walkSpeed;
+            float currentSpeed = isSprinting ? sprintSpeed : walkSpeed;
 
-        controller.Move(transform.TransformDirection(moveDirection) * currentSpeed * Time.deltaTime);
+            controller.Move(transform.TransformDirection(moveDirection) * currentSpeed * Time.deltaTime);
+        }
 
         _PlayerVelocity.y += gravity * Time.deltaTime;
 
@@ -87,6 +82,16 @@ public class PlayerController : MonoBehaviour
             _PlayerVelocity.y = -2f;
 
         controller.Move(_PlayerVelocity * Time.deltaTime);
+    }
+
+    public void SetActiveState(bool state)
+    {
+        isActive = state;
+
+        if (isActive)
+        {
+            _PlayerVelocity = Vector3.zero;
+        }
     }
 
     void HandleSprint()
@@ -149,7 +154,7 @@ public class PlayerController : MonoBehaviour
 
     void Jump()
     {
-        if (isGrounded)
+        if (isGrounded && isActive)
             _PlayerVelocity.y = Mathf.Sqrt(jumpHeight * -3.0f * gravity);
     }
 
@@ -157,7 +162,4 @@ public class PlayerController : MonoBehaviour
     {
         input.Jump.performed += ctx => Jump();
     }
-
-   
 }
-  
