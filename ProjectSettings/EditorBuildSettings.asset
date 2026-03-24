@@ -21,5 +21,5 @@ EditorBuildSettings:
     path: Assets/Scenes/room2.unity
     guid: 9c4e4d8a820f2f1458e56792fd27ba7e
   m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 0d414895d868a4d3bb2407589cb10256, type: 3}
   m_UseUCBPForAssetBundles: 0
