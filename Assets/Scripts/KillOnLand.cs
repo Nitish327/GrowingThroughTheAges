@@ -5,7 +5,7 @@ public class KillOnLand : MonoBehaviour
 {
     void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Melee"))
+        if (other.CompareTag("player"))
         {
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         }

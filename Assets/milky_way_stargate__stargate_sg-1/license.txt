@@ -1,0 +1,11 @@
+Model Information:
+* title:	Milky Way Stargate | Stargate SG-1
+* source:	https://sketchfab.com/3d-models/milky-way-stargate-stargate-sg-1-517b56e322a548ac81dd8454dbbd95bf
+* author:	Anquietas System (https://sketchfab.com/anquietas-sys)
+
+Model License:
+* license type:	CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+* requirements:	Author must be credited. No commercial use.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Milky Way Stargate | Stargate SG-1" (https://sketchfab.com/3d-models/milky-way-stargate-stargate-sg-1-517b56e322a548ac81dd8454dbbd95bf) by Anquietas System (https://sketchfab.com/anquietas-sys) licensed under CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
