@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: 076ad0003f05a6e479a40cc6b290096e, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -1275,9 +1275,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7202271454713460447, guid: 7ca7b70b95a24c3409cff29d2be52bbf, type: 3}
       propertyPath: m_Enabled
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7202271454713460447, guid: 7ca7b70b95a24c3409cff29d2be52bbf, type: 3}
     m_RemovedGameObjects:
     - {fileID: 65702495048144492, guid: 7ca7b70b95a24c3409cff29d2be52bbf, type: 3}
     m_AddedGameObjects:
@@ -1309,7 +1310,37 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7ca7b70b95a24c3409cff29d2be52bbf, type: 3}
       insertIndex: -1
       addedObject: {fileID: 238549745}
+    - targetCorrespondingSourceObject: {fileID: -5568371526223589888, guid: 7ca7b70b95a24c3409cff29d2be52bbf, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1586401503}
   m_SourcePrefab: {fileID: 100100000, guid: 7ca7b70b95a24c3409cff29d2be52bbf, type: 3}
+--- !u!1 &1586401502 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -5568371526223589888, guid: 7ca7b70b95a24c3409cff29d2be52bbf, type: 3}
+  m_PrefabInstance: {fileID: 1586401501}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &1586401503
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1586401502}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 2534964839176971238, guid: 7ca7b70b95a24c3409cff29d2be52bbf, type: 3}
 --- !u!1 &1679083746 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a775de8603b93430ebc0b93c58240377, type: 3}
