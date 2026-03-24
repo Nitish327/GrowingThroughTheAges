@@ -23,6 +23,18 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/mainRoom 1.unity
     guid: 3f43e68a446064a09bab946d1022d052
+  - enabled: 1
+    path: Assets/Scenes/mainRoom 2.unity
+    guid: 2bbaaeb0d304144b78aab6125be65de2
+  - enabled: 1
+    path: Assets/Scenes/elevator_scene.unity
+    guid: c8b1f647af08d5a4fade4b3b2cc48d42
+  - enabled: 1
+    path: Assets/Scenes/mainRoom 3.unity
+    guid: 56b620fdeb91f4d6ea55b5c5278a605c
+  - enabled: 1
+    path: Assets/Scenes/elevator_scene 1.unity
+    guid: c1a37a010ca8045c49d67ef2de0af0aa
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 0d414895d868a4d3bb2407589cb10256, type: 3}
   m_UseUCBPForAssetBundles: 0

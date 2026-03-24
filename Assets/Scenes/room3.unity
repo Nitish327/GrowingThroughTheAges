@@ -1021,7 +1021,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a4b2975e8076542f7900129946b3f157, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneLoaderTrigger
-  sceneToLoad: mainRoom
+  sceneToLoad: mainRoom 2
 --- !u!1 &711010982
 GameObject:
   m_ObjectHideFlags: 0
