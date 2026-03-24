@@ -28,17 +28,7 @@ public class PlayerController : MonoBehaviour
     bool isSprinting;
     bool sprintOnCooldown;
 
-    [Header("Attacking")]
-    public swordInfo sword;
-    public axeInfo axe;
-    public warHammerInfo hammer;
-    public spearInfo spear;
-    public float attackDistance = 3f;
-    public float attackDelay = 0.4f;
-    public float attackSpeed = 1f;
-    public int attackDamage = 1;
-    public float knockbackForce = 5f;
-    public LayerMask attackLayer;
+   
 
     Vector3 _PlayerVelocity;
     bool isGrounded;
