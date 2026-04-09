@@ -36,5 +36,10 @@ EditorBuildSettings:
     path: Assets/Scenes/elevator_scene 1.unity
     guid: c1a37a010ca8045c49d67ef2de0af0aa
   m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: a3dc558df96524844bc121efffd3a51d, type: 2}
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: e10a467b35c624cb6a0da465d9f030be, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 0d414895d868a4d3bb2407589cb10256, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: b71c45e1614f047d7a6a059e769bb9aa, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 9535610848264460b9308429df926b3f, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 1c722064ec49c434685f825c8b0431ed, type: 2}
   m_UseUCBPForAssetBundles: 0
